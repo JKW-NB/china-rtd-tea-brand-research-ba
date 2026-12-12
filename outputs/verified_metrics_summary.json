@@ -1,0 +1,376 @@
+{
+  "financials": {
+    "nongfu_trajectory": {
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "total_rev_bn": [
+        426.67,
+        428.96,
+        525.53
+      ],
+      "tea_rev_bn": [
+        126.59,
+        167.45,
+        215.96
+      ],
+      "tea_share_pct": [
+        29.7,
+        39.0,
+        41.1
+      ],
+      "tea_yoy_pct": [
+        83.3,
+        32.3,
+        29.0
+      ],
+      "gross_margin_pct": [
+        59.5,
+        58.1,
+        60.5
+      ],
+      "sales_exp_ratio_pct": [
+        21.8,
+        21.4,
+        18.6
+      ],
+      "net_margin_pct": [
+        28.31,
+        28.26,
+        30.19
+      ]
+    },
+    "peers_2025": [
+      {
+        "company": "农夫山泉",
+        "ticker": "9633.HK",
+        "total_rev_bn": 525.53,
+        "beverage_rev_bn": 525.53,
+        "gross_margin_pct": 60.5,
+        "net_margin_pct": 30.19
+      },
+      {
+        "company": "康师傅控股",
+        "ticker": "0322.HK",
+        "total_rev_bn": 790.68,
+        "beverage_rev_bn": 501.23,
+        "gross_margin_pct": 34.8,
+        "net_margin_pct": 5.69
+      },
+      {
+        "company": "统一企业中国",
+        "ticker": "0220.HK",
+        "total_rev_bn": 317.14,
+        "beverage_rev_bn": 194.7,
+        "gross_margin_pct": 33.2,
+        "net_margin_pct": 6.46
+      },
+      {
+        "company": "东鹏饮料",
+        "ticker": "605499.SH",
+        "total_rev_bn": 208.75,
+        "beverage_rev_bn": 208.75,
+        "gross_margin_pct": 44.92,
+        "net_margin_pct": 21.2
+      }
+    ]
+  },
+  "market_shares": [
+    {
+      "track": "无糖即饮茶",
+      "brand_group": "农夫山泉(东方树叶)",
+      "market_share_mid_pct": 72.5,
+      "share_range_note": "70%-75%+(部分口径75%-80%)",
+      "stage": "存量优化/单极垄断",
+      "source_note": "马上赢/尼尔森2024-2025监测"
+    },
+    {
+      "track": "无糖即饮茶",
+      "brand_group": "三得利",
+      "market_share_mid_pct": 9.0,
+      "share_range_note": "8%-10%",
+      "stage": "存量优化/稳居第二",
+      "source_note": "马上赢2024-2025监测"
+    },
+    {
+      "track": "无糖即饮茶",
+      "brand_group": "果子熟了",
+      "market_share_mid_pct": 5.5,
+      "share_range_note": "跻身前三(新锐黑马)",
+      "stage": "存量优化/花果茶突围",
+      "source_note": "马上赢/行业公开报道2024-2025"
+    },
+    {
+      "track": "无糖即饮茶",
+      "brand_group": "康师傅/统一及其他",
+      "market_share_mid_pct": 13.0,
+      "share_range_note": "传统巨头及长尾品牌合计",
+      "stage": "存量优化/渠道跟随",
+      "source_note": "马上赢2024-2025推算残差"
+    },
+    {
+      "track": "中式养生水",
+      "brand_group": "元气森林(好自在)",
+      "market_share_mid_pct": 54.0,
+      "share_range_note": "50.8%-58%",
+      "stage": "高速成长/2.0品质洗牌",
+      "source_note": "马上赢/前瞻产业研究院2024-2025"
+    },
+    {
+      "track": "中式养生水",
+      "brand_group": "好望水/可漾/轻上等第二梯队",
+      "market_share_mid_pct": 28.0,
+      "share_range_note": "多强格局(细分植物水)",
+      "stage": "高速成长/差异化切入",
+      "source_note": "前瞻产业研究院/公开行业报道"
+    },
+    {
+      "track": "中式养生水",
+      "brand_group": "传统巨头新入局及其他",
+      "market_share_mid_pct": 18.0,
+      "share_range_note": "农夫/康师傅/统一2025切入",
+      "stage": "高速成长/供应链2.0竞争",
+      "source_note": "行业公开报道综合估计"
+    }
+  ],
+  "sku_pricing": {
+    "sku_count": 9,
+    "df_500_vs_900_savings_pct": {
+      "cvs_list_saving_pct": 28.0,
+      "case_vs_500_list_saving_pct": 44.0
+    },
+    "skus": [
+      {
+        "brand": "农夫山泉·东方树叶",
+        "sku_name": "茉莉花茶/乌龙茶(常规装)",
+        "category": "无糖纯茶",
+        "volume_ml": 500,
+        "cvs_list_price": 5.0,
+        "promo_or_case_price": 4.4,
+        "channel_focus": "全渠道+便利店+传统流通",
+        "core_positioning": "无糖纯茶国民标杆/0糖0卡0香精",
+        "list_price_per_100ml": 1.0,
+        "promo_price_per_100ml": 0.88,
+        "promo_discount_pct": 12.0
+      },
+      {
+        "brand": "农夫山泉·东方树叶",
+        "sku_name": "茉莉花茶/青柑普洱(大瓶装)",
+        "category": "无糖纯茶",
+        "volume_ml": 900,
+        "cvs_list_price": 6.5,
+        "promo_or_case_price": 5.0,
+        "channel_focus": "便利店+商超+电商整箱",
+        "core_positioning": "高质价比办公/居家水替降维打击",
+        "list_price_per_100ml": 0.72,
+        "promo_price_per_100ml": 0.56,
+        "promo_discount_pct": 23.1
+      },
+      {
+        "brand": "三得利",
+        "sku_name": "乌龙茶/茉莉乌龙(常规装)",
+        "category": "无糖纯茶",
+        "volume_ml": 500,
+        "cvs_list_price": 5.5,
+        "promo_or_case_price": 3.3,
+        "channel_focus": "便利店+商超+高频促销",
+        "core_positioning": "日系经典无糖茶/强终端买赠动销",
+        "list_price_per_100ml": 1.1,
+        "promo_price_per_100ml": 0.66,
+        "promo_discount_pct": 40.0
+      },
+      {
+        "brand": "三得利",
+        "sku_name": "乌龙茶(大瓶装)",
+        "category": "无糖纯茶",
+        "volume_ml": 1250,
+        "cvs_list_price": 7.5,
+        "promo_or_case_price": 5.8,
+        "channel_focus": "商超+电商整箱",
+        "core_positioning": "家庭及重度茶饮水替大规格",
+        "list_price_per_100ml": 0.6,
+        "promo_price_per_100ml": 0.46,
+        "promo_discount_pct": 22.7
+      },
+      {
+        "brand": "果子熟了",
+        "sku_name": "栀栀乌龙/多多柠檬茶等",
+        "category": "无糖花果茶",
+        "volume_ml": 500,
+        "cvs_list_price": 5.5,
+        "promo_or_case_price": 3.5,
+        "channel_focus": "便利店+新零售+校园",
+        "core_positioning": "扁方瓶高颜值+花果香年轻化突围",
+        "list_price_per_100ml": 1.1,
+        "promo_price_per_100ml": 0.7,
+        "promo_discount_pct": 36.4
+      },
+      {
+        "brand": "果子熟了",
+        "sku_name": "大瓶装无糖茶",
+        "category": "无糖花果茶",
+        "volume_ml": 970,
+        "cvs_list_price": 6.5,
+        "promo_or_case_price": 5.2,
+        "channel_focus": "便利店+零食量贩+电商",
+        "core_positioning": "切入大规格水替红海",
+        "list_price_per_100ml": 0.67,
+        "promo_price_per_100ml": 0.54,
+        "promo_discount_pct": 20.0
+      },
+      {
+        "brand": "元气森林·好自在",
+        "sku_name": "红豆薏米水/红枣枸杞水",
+        "category": "中式养生水",
+        "volume_ml": 500,
+        "cvs_list_price": 5.0,
+        "promo_or_case_price": 4.2,
+        "channel_focus": "便利店+电商+零食量贩",
+        "core_positioning": "中式养生水断层龙头/熬煮药食同源",
+        "list_price_per_100ml": 1.0,
+        "promo_price_per_100ml": 0.84,
+        "promo_discount_pct": 16.0
+      },
+      {
+        "brand": "元气森林·好自在",
+        "sku_name": "红豆薏米水(大瓶装)",
+        "category": "中式养生水",
+        "volume_ml": 1000,
+        "cvs_list_price": 7.8,
+        "promo_or_case_price": 6.2,
+        "channel_focus": "商超+电商整箱",
+        "core_positioning": "高复购轻养生日常水替",
+        "list_price_per_100ml": 0.78,
+        "promo_price_per_100ml": 0.62,
+        "promo_discount_pct": 20.5
+      },
+      {
+        "brand": "好望水",
+        "sku_name": "照顾系列/薏米水",
+        "category": "中式养生水",
+        "volume_ml": 500,
+        "cvs_list_price": 6.0,
+        "promo_or_case_price": 4.8,
+        "channel_focus": "精品便利店+小红书种草",
+        "core_positioning": "东方美学+细分轻滋补情绪价值",
+        "list_price_per_100ml": 1.2,
+        "promo_price_per_100ml": 0.96,
+        "promo_discount_pct": 20.0
+      }
+    ]
+  },
+  "unit_economics": {
+    "disclaimer": "单瓶 P&L 为基于上市公司年报毛利/费率基准与饮料行业常规渠道扣点搭建的模型假设，用于商业推演与敏感性分析。",
+    "models": [
+      {
+        "model_name": "头部自建厂标杆 (500ml 常规装)",
+        "retail_price": 5.0,
+        "channel_take_rate": 0.4,
+        "bom_and_mfg_cost": 1.05,
+        "logistics_and_promo": 0.5,
+        "note": "对标农夫山泉自建水源与无菌线模式（理论出厂毛利率约 60.5%）",
+        "ex_factory_tax_incl": 3.0,
+        "ex_factory_net": 2.65,
+        "gross_profit": 1.6,
+        "gross_margin_pct": 60.4,
+        "operating_profit": 1.1,
+        "operating_margin_pct": 41.5
+      },
+      {
+        "model_name": "头部自建厂大瓶装 (900ml 水替)",
+        "retail_price": 6.5,
+        "channel_take_rate": 0.38,
+        "bom_and_mfg_cost": 1.48,
+        "logistics_and_promo": 0.65,
+        "note": "单瓶绝对毛利更高，以低百毫升单价挤压竞品货架",
+        "ex_factory_tax_incl": 4.03,
+        "ex_factory_net": 3.57,
+        "gross_profit": 2.09,
+        "gross_margin_pct": 58.5,
+        "operating_profit": 1.44,
+        "operating_margin_pct": 40.3
+      },
+      {
+        "model_name": "新锐 OEM 代工品牌 (500ml 常规装)",
+        "retail_price": 5.5,
+        "channel_take_rate": 0.46,
+        "bom_and_mfg_cost": 1.45,
+        "logistics_and_promo": 0.78,
+        "note": "典型新消费品牌初期 OEM 代工账本（出厂毛利率约 44.8%）",
+        "ex_factory_tax_incl": 2.97,
+        "ex_factory_net": 2.63,
+        "gross_profit": 1.18,
+        "gross_margin_pct": 44.9,
+        "operating_profit": 0.4,
+        "operating_margin_pct": 15.2
+      },
+      {
+        "model_name": "提案新品：茶+草本轻养生 (500ml)",
+        "retail_price": 5.5,
+        "channel_take_rate": 0.44,
+        "bom_and_mfg_cost": 1.38,
+        "logistics_and_promo": 0.68,
+        "note": "目标出厂毛利率约 49.4%，为首年试点留出安全边际",
+        "ex_factory_tax_incl": 3.08,
+        "ex_factory_net": 2.73,
+        "gross_profit": 1.35,
+        "gross_margin_pct": 49.5,
+        "operating_profit": 0.67,
+        "operating_margin_pct": 24.5
+      }
+    ],
+    "breakeven_assumption": {
+      "pilot_stores": 5000,
+      "season_days": 180,
+      "note": "以 5,000 家便利店 180 天旺季（约 6 个月）测算盈亏平衡所需单店日均动销（PSD，瓶/店/天）。"
+    },
+    "breakeven_matrix": [
+      {
+        "fixed_budget_wan": 300,
+        "uc_0.90_bottles_wan": 333.3,
+        "uc_0.90_psd": 3.7,
+        "uc_1.10_bottles_wan": 272.7,
+        "uc_1.10_psd": 3.03,
+        "uc_1.30_bottles_wan": 230.8,
+        "uc_1.30_psd": 2.56,
+        "uc_1.50_bottles_wan": 200.0,
+        "uc_1.50_psd": 2.22
+      },
+      {
+        "fixed_budget_wan": 500,
+        "uc_0.90_bottles_wan": 555.6,
+        "uc_0.90_psd": 6.17,
+        "uc_1.10_bottles_wan": 454.5,
+        "uc_1.10_psd": 5.05,
+        "uc_1.30_bottles_wan": 384.6,
+        "uc_1.30_psd": 4.27,
+        "uc_1.50_bottles_wan": 333.3,
+        "uc_1.50_psd": 3.7
+      },
+      {
+        "fixed_budget_wan": 800,
+        "uc_0.90_bottles_wan": 888.9,
+        "uc_0.90_psd": 9.88,
+        "uc_1.10_bottles_wan": 727.3,
+        "uc_1.10_psd": 8.08,
+        "uc_1.30_bottles_wan": 615.4,
+        "uc_1.30_psd": 6.84,
+        "uc_1.50_bottles_wan": 533.3,
+        "uc_1.50_psd": 5.93
+      },
+      {
+        "fixed_budget_wan": 1200,
+        "uc_0.90_bottles_wan": 1333.3,
+        "uc_0.90_psd": 14.81,
+        "uc_1.10_bottles_wan": 1090.9,
+        "uc_1.10_psd": 12.12,
+        "uc_1.30_bottles_wan": 923.1,
+        "uc_1.30_psd": 10.26,
+        "uc_1.50_bottles_wan": 800.0,
+        "uc_1.50_psd": 8.89
+      }
+    ]
+  }
+}
