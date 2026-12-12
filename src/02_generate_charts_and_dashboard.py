@@ -427,7 +427,11 @@ window.addEventListener('resize', ()=>{{ c1.resize(); c2.resize(); }});
 """
     with open(OUT_DIR / "beverage_brand_dashboard.html", "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"交互式看板已生成至: {OUT_DIR / 'beverage_brand_dashboard.html'}")
+    docs_dir = ROOT / "docs"
+    docs_dir.mkdir(parents=True, exist_ok=True)
+    with open(docs_dir / "index.html", "w", encoding="utf-8") as f:
+        f.write(html)
+    print(f"交互式看板已生成至: {OUT_DIR / 'beverage_brand_dashboard.html'} 及 {docs_dir / 'index.html'}")
 
 
 def main() -> None:

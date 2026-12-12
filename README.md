@@ -3,7 +3,7 @@
 > **研究视角**：快消品牌研究 / 产品品牌（ABM）/ 经营管理参谋  
 > **服务对象**：快消饮品企业品牌负责人、市场洞察团队、经营决策层  
 > **技术栈**：`Python (Pandas / Matplotlib)` · `单瓶 Unit Economics P&L 与 PSD 盈亏平衡建模` · `ECharts 离线交互模拟器` · `市场研究定量/定性工具包`  
-> **核心交付物**：[完整咨询版研究报告](report/品牌与品类研究报告_中国无糖茶与中式养生水竞争格局与新品破局.md) · [消费者定量问卷与深访提纲](research_design/消费者定量问卷与定性访谈提纲.md) · 交互模拟器（下载后双击打开 [`outputs/beverage_brand_dashboard.html`](outputs/beverage_brand_dashboard.html)）
+> **核心交付物**：[完整咨询版研究报告](report/品牌与品类研究报告_中国无糖茶与中式养生水竞争格局与新品破局.md) · [消费者定量问卷与深访提纲](research_design/消费者定量问卷与定性访谈提纲.md) · **[在线交互式品牌战略与新品上市模拟器](https://jkw-nb.github.io/china-rtd-tea-brand-research-ba/)**（离线版：[`outputs/beverage_brand_dashboard.html`](outputs/beverage_brand_dashboard.html)）
 
 ---
 
